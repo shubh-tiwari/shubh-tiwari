@@ -1,6 +1,6 @@
 ### Hi, I'm Shubham 👋
 
-I'm a **Staff ML Engineer** in Delhi. I build **infrastructure that makes LLM agents reliable**: guardrails, memory,
+I'm a **Staff ML Engineer** at [Atlys](https://atlys.com), based in Delhi. I build **infrastructure that makes LLM agents reliable**: guardrails, memory,
 tool routing and evals. I also work on **computer vision**: OCR, object detection, defect detection
 and segmentation.
 
