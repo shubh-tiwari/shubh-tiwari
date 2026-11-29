@@ -39,6 +39,4 @@ blocked action shows its reason, and a human approves anything irreversible.
 
 **Stack:** Python · TypeScript · MCP · Claude / LLM APIs · PyTorch · OpenCV · uv
 
-<!-- Add your links here, e.g.
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/<you>) · [X](https://x.com/<you>)
--->
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/tiwari-shubham/)
