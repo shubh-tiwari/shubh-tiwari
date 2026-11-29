@@ -34,9 +34,3 @@ blocked action shows its reason, and a human approves anything irreversible.
 [unsupervised_crack_segmentation](https://github.com/shubh-tiwari/unsupervised_crack_segmentation) ·
 [barcode_localizer](https://github.com/shubh-tiwari/barcode_localizer) ·
 [ocr_improve](https://github.com/shubh-tiwari/ocr_improve)
-
----
-
-**Stack:** Python · TypeScript · MCP · Claude / LLM APIs · PyTorch · OpenCV · uv
-
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/tiwari-shubham/)
