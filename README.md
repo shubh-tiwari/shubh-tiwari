@@ -26,6 +26,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**munim**](https://github.com/shubh-tiwari/munim) | A WhatsApp bookkeeping agent for small shops. It understands Hinglish voice notes and bill photos, drafts GST invoices, follows up on udhaar (credit) and syncs to Tally. |
 | [**quoteforge**](https://github.com/shubh-tiwari/quoteforge) | Instant quotes for 3D-printing and CNC shops. Upload an STL or STEP file and get DFM checks, a 3D heatmap and a GST-ready quote in about a second. |
 | [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. |
+| [**strobee**](https://github.com/shubh-tiwari/strobee) | An AI growth team for D2C brands. Specialist agents read Shopify, Meta and Google Ads, Shiprocket and Blinkit/Zepto together, brief the founder every morning, and move ad spend only with approval. |
 
 #### 👁️ Computer vision: OCR & object detection
 
