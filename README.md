@@ -20,7 +20,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**safeswap**](https://github.com/shubh-tiwari/safeswap) | Measures how much quality you lose by switching to a cheaper LLM, with confidence intervals from a small shadow sample. |
 | [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. [Live demo →](https://probin-wine.vercel.app) |
 
-#### 🇮🇳 Applied AI for Indian businesses
+#### 🧾 AI agents that run real workflows
 
 | Project | What it does |
 |---|---|
