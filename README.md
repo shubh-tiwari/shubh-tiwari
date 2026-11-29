@@ -18,7 +18,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**foveal**](https://github.com/shubh-tiwari/foveal) | Multimodal working memory for agents. The agent perceives each image once, references it cheaply, and zooms in only when needed. |
 | [**toolmem**](https://github.com/shubh-tiwari/toolmem) | Sends an agent only the tools each request needs, using hybrid retrieval over MCP and function tools, with built-in evals. |
 | [**safeswap**](https://github.com/shubh-tiwari/safeswap) | Measures how much quality you lose by switching to a cheaper LLM, with confidence intervals from a small shadow sample. |
-| [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. [Live demo →](https://probin-wine.vercel.app) |
+| [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. |
 
 #### 🧾 AI agents that run real workflows
 
