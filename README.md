@@ -1,8 +1,8 @@
 ### Hi, I'm Shubham 👋
 
 I'm an AI engineer in Delhi. I build **infrastructure that makes LLM agents reliable**: guardrails, memory,
-tool routing and evals. Before LLMs, I did
-computer vision: OCR, defect detection and segmentation.
+tool routing and evals. I also work on **computer vision**: OCR, object detection, defect detection
+and segmentation.
 
 I prefer tools that are **deterministic where it matters**. Checks run with zero LLM tokens, every
 blocked action shows its reason, and a human approves anything irreversible.
@@ -27,7 +27,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**quoteforge**](https://github.com/shubh-tiwari/quoteforge) | Instant quotes for 3D-printing and CNC shops. Upload an STL or STEP file and get DFM checks, a 3D heatmap and a GST-ready quote in about a second. |
 | [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. |
 
-#### 👁️ Computer vision (earlier work)
+#### 👁️ Computer vision: OCR & object detection
 
 [captcha-recognition](https://github.com/shubh-tiwari/captcha-recognition) (CRNN) ·
 [random-forest-scratch-segmentation](https://github.com/shubh-tiwari/random-forest-scratch-segmentation) ·
