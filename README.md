@@ -1,7 +1,7 @@
 ### Hi, I'm Shubham 👋
 
 I'm an AI engineer in Delhi. I build **infrastructure that makes LLM agents reliable**: guardrails, memory,
-tool routing and evals. I also build **applied AI products for Indian businesses**. Before LLMs, I did
+tool routing and evals. Before LLMs, I did
 computer vision: OCR, defect detection and segmentation.
 
 I prefer tools that are **deterministic where it matters**. Checks run with zero LLM tokens, every
