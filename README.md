@@ -15,6 +15,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 |---|---|
 | [**mcp-guard**](https://github.com/shubh-tiwari/mcp-guard) | A prompt-injection and privacy firewall for personal MCP agents. It blocks data exfiltration (for example, a tax return sent to an attacker's address) in under 1 ms, with no LLM calls. |
 | [**memory-linter**](https://github.com/shubh-tiwari/memory-linter) | ESLint for your agent's `MEMORY.md`. It catches contradictory facts, such as two current employers, or a meal that clashes with a locked allergy, before they stick. |
+| [**spend-gate**](https://github.com/shubh-tiwari/spend-gate) | Gives your agent an allowance, not your credit card. It blocks non-refundable bookings, hidden subscriptions and overspending before any money moves, and the agent fixes the cart itself. |
 | [**foveal**](https://github.com/shubh-tiwari/foveal) | Multimodal working memory for agents. The agent perceives each image once, references it cheaply, and zooms in only when needed. |
 | [**toolmem**](https://github.com/shubh-tiwari/toolmem) | Sends an agent only the tools each request needs, using hybrid retrieval over MCP and function tools, with built-in evals. |
 | [**safeswap**](https://github.com/shubh-tiwari/safeswap) | Measures how much quality you lose by switching to a cheaper LLM, with confidence intervals from a small shadow sample. |
