@@ -18,6 +18,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**spend-gate**](https://github.com/shubh-tiwari/spend-gate) | Give your AI agent an allowance, not your credit card. A deterministic spending firewall for MCP agents: blocks non-refundable bookings, hidden subscriptions and overspending before any money moves. Zero LLM tokens. |
 | [**foveal**](https://github.com/shubh-tiwari/foveal) | Multimodal working memory for agents. The agent perceives each image once, references it cheaply, and zooms in only when needed. |
 | [**toolmem**](https://github.com/shubh-tiwari/toolmem) | Sends an agent only the tools each request needs, using hybrid retrieval over MCP and function tools, with built-in evals. |
+| [**hop-trimmer**](https://github.com/shubh-tiwari/hop-trimmer) | Cuts multi-hop agent latency and keeps prompt caches hot: a cache-safe prompt layout, parallel tool execution, compact payload handles, and per-hop cache telemetry. |
 | [**safeswap**](https://github.com/shubh-tiwari/safeswap) | Measures how much quality you lose by switching to a cheaper LLM, with confidence intervals from a small shadow sample. |
 
 #### 🧾 AI agents that run real workflows
