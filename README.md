@@ -30,11 +30,12 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**probin**](https://github.com/shubh-tiwari/probin) | Ask your production a question in plain language and get charts, alerts and code review for teams that build with coding agents. |
 | [**strobee**](https://github.com/shubh-tiwari/strobee) | An AI growth team for D2C brands. Specialist agents read Shopify, Meta and Google Ads, Shiprocket and Blinkit/Zepto together, brief the founder every morning, and move ad spend only with approval. |
 
-#### 🔬 Fine-tuning & evaluation
+#### 🔬 Fine-tuning, serving & evaluation
 
 | Project | What it does |
 |---|---|
 | [**model-probe**](https://github.com/shubh-tiwari/model-probe) | Diagnose small VLMs/LLMs for document extraction: where accuracy is lost, what to LoRA, the cheapest token budget, and what a merge or quantization broke. |
+| [**kv-trace**](https://github.com/shubh-tiwari/kv-trace) | Replay LLM request traces through simulated vLLM/SGLang KV caches: find what breaks prefix-cache hits, fix the prompt layout, and compare routing across replicas. |
 
 #### 👁️ Computer vision: OCR & object detection
 
