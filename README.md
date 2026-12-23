@@ -41,7 +41,7 @@ blocked action shows its reason, and a human approves anything irreversible.
 
 | Project | What it does |
 |---|---|
-| [**glassbox-ai**](https://github.com/shubh-tiwari/glassbox-ai) | See inside generative AI. Interactive visualizers for LLM and image model architecture, training, fine-tuning, inference, AI agents and system design, each with practice code. |
+| [**glassbox-ai**](https://github.com/shubh-tiwari/glassbox-ai) | See inside generative AI. Interactive visualizers for LLM and image model architecture, training, fine-tuning, inference, AI agents and system design, each with practice code. [Try it live](https://ai-glassbox.vercel.app). |
 
 #### 👁️ Computer vision: OCR & object detection
 
