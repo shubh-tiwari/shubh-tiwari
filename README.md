@@ -37,6 +37,12 @@ blocked action shows its reason, and a human approves anything irreversible.
 | [**model-probe**](https://github.com/shubh-tiwari/model-probe) | Diagnose small VLMs/LLMs for document extraction: where accuracy is lost, what to LoRA, the cheapest token budget, and what a merge or quantization broke. |
 | [**kv-trace**](https://github.com/shubh-tiwari/kv-trace) | Replay LLM request traces through simulated vLLM/SGLang KV caches: find what breaks prefix-cache hits, fix the prompt layout, and compare routing across replicas. |
 
+#### 🎓 Learning tools
+
+| Project | What it does |
+|---|---|
+| [**glassbox-ai**](https://github.com/shubh-tiwari/glassbox-ai) | See inside generative AI. Interactive visualizers for LLM and image model architecture, training, fine-tuning, inference, AI agents and system design, each with practice code. |
+
 #### 👁️ Computer vision: OCR & object detection
 
 [captcha-recognition](https://github.com/shubh-tiwari/captcha-recognition) (CRNN) ·
